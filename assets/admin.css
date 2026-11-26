@@ -1,0 +1,35 @@
+.jtb .jtb-items input { width: 100%; }
+.jtb .jtb-rm { font-size: 20px; line-height: 1; color: #b32d2e; text-decoration: none; }
+.jtb .jtb-totals { display: flex; gap: 28px; margin-top: 6px; font-size: 14px; }
+.jtb .jtb-section { background: #fff; border: 1px solid #c3c4c7; padding: 10px; margin-bottom: 10px; max-width: 900px; }
+.jtb .jtb-section textarea { margin-top: 6px; }
+.jtb .jtb-section .jtb-rm-section { color: #b32d2e; }
+.jtb details { margin: 10px 0 20px; }
+.jtb details ol { margin-left: 20px; list-style: decimal; }
+.jtb .jtb-form textarea.large-text, .jtb .jtb-form input.large-text { max-width: 900px; }
+
+/* invoice status on the documents list */
+.jtb table.widefat tr[class*="jtb-st-"] > td:first-child { box-shadow: inset 4px 0 0 var(--jtb-st); }
+.jtb table.widefat tr[class*="jtb-st-"] > td { background: var(--jtb-st-bg); }
+.jtb tr.jtb-st-unsent  { --jtb-st: #dba617; --jtb-st-bg: #fcf9e8; }
+.jtb tr.jtb-st-sent    { --jtb-st: #2271b1; --jtb-st-bg: #f0f6fc; }
+.jtb tr.jtb-st-overdue { --jtb-st: #d63638; --jtb-st-bg: #fcf0f1; }
+.jtb tr.jtb-st-paid    { --jtb-st: #00a32a; --jtb-st-bg: #edfaef; }
+.jtb .jtb-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; margin-bottom: 3px; }
+.jtb .jtb-badge-unsent  { background: #f5e6ab; color: #614200; }
+.jtb .jtb-badge-sent    { background: #c5d9ed; color: #0a3a66; }
+.jtb .jtb-badge-overdue { background: #facfd2; color: #8a2424; }
+.jtb .jtb-badge-paid    { background: #b8e6bf; color: #00450c; }
+
+/* finances */
+.jtb .jtb-fin-filter { margin: 12px 0 16px; }
+.jtb .jtb-fin-cards { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 12px; }
+.jtb .jtb-fin-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 14px 18px; flex: 1 1 280px; max-width: 420px; }
+.jtb .jtb-fin-card h3 { margin: 0 0 8px; font-size: 14px; color: #50575e; font-weight: 600; }
+.jtb .jtb-fin-big { font-size: 28px; font-weight: 600; line-height: 1.2; margin-bottom: 10px; }
+.jtb .jtb-fin-big small { display: block; font-size: 12px; font-weight: normal; color: #646970; }
+.jtb .jtb-fin-card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 0; }
+.jtb .jtb-fin-card dt { color: #646970; }
+.jtb .jtb-fin-card dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.jtb .jtb-fin-table td:not(:first-child), .jtb .jtb-fin-table th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.jtb .jtb-fin-table tr.jtb-fin-current td { background: #f0f6fc; font-weight: 600; }
